@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Собрать ланч - Сытый босс</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Сытый босс</h1>
+    <nav>
+      <a href="index.html">О нас</a>
+      <a href="lunch-menu.html" id="active">Собрать ланч</a>
+      <a href="checkout.html">Оформить заказ</a>
+      <a href="orders.html">Заказы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="combo-section">
+      <h2 class="combo-title">Доступные для заказа комбо</h2>
+      <div class="combo-grid">
+        <div class="combo-card">
+          <div class="combo-item"><span class="combo-icon">🍲</span><span class="combo-label">Суп</span></div>
+          <div class="combo-item"><span class="combo-icon">🍝</span><span class="combo-label">Главное блюдо</span></div>
+          <div class="combo-item"><span class="combo-icon">🌽</span><span class="combo-label">Салат</span></div>
+          <div class="combo-item"><span class="combo-icon">🥤</span><span class="combo-label">Напиток</span></div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-item"><span class="combo-icon">🍲</span><span class="combo-label">Суп</span></div>
+          <div class="combo-item"><span class="combo-icon">🍝</span><span class="combo-label">Главное блюдо</span></div>
+          <div class="combo-item"><span class="combo-icon">🥤</span><span class="combo-label">Напиток</span></div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-item"><span class="combo-icon">🍲</span><span class="combo-label">Суп</span></div>
+          <div class="combo-item"><span class="combo-icon">🌽</span><span class="combo-label">Салат</span></div>
+          <div class="combo-item"><span class="combo-icon">🥤</span><span class="combo-label">Напиток</span></div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-item"><span class="combo-icon">🍝</span><span class="combo-label">Главное блюдо</span></div>
+          <div class="combo-item"><span class="combo-icon">🌽</span><span class="combo-label">Салат</span></div>
+          <div class="combo-item"><span class="combo-icon">🥤</span><span class="combo-label">Напиток</span></div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-item"><span class="combo-icon">🍝</span><span class="combo-label">Главное блюдо</span></div>
+          <div class="combo-item"><span class="combo-icon">🥤</span><span class="combo-label">Напиток</span></div>
+        </div>
+        <div class="combo-card combo-dessert">
+          <div class="combo-item"><span class="combo-icon">🧁</span><span class="combo-label">Десерт</span></div>
+          <p class="combo-note">(Можно добавить к любому заказу)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" data-active-filter="">
+      <h2>Выберите суп</h2>
+      <div class="filters">
+        <button class="filter-btn" data-kind="fish">рыбный</button>
+        <button class="filter-btn" data-kind="meat">мясной</button>
+        <button class="filter-btn" data-kind="veg">вегетарианский</button>
+      </div>
+      <div class="dishes-grid" data-category="soup"></div>
+    </section>
+
+    <section class="menu-section" data-active-filter="">
+      <h2>Выберите главное блюдо</h2>
+      <div class="filters">
+        <button class="filter-btn" data-kind="fish">рыбное</button>
+        <button class="filter-btn" data-kind="meat">мясное</button>
+        <button class="filter-btn" data-kind="veg">вегетарианское</button>
+      </div>
+      <div class="dishes-grid" data-category="main"></div>
+    </section>
+
+    <section class="menu-section" data-active-filter="">
+      <h2>Выберите салат или стартер</h2>
+      <div class="filters">
+        <button class="filter-btn" data-kind="fish">рыбный</button>
+        <button class="filter-btn" data-kind="meat">мясной</button>
+        <button class="filter-btn" data-kind="veg">вегетарианский</button>
+      </div>
+      <div class="dishes-grid" data-category="salad"></div>
+    </section>
+
+    <section class="menu-section" data-active-filter="">
+      <h2>Выберите напиток</h2>
+      <div class="filters">
+        <button class="filter-btn" data-kind="cold">холодный</button>
+        <button class="filter-btn" data-kind="hot">горячий</button>
+      </div>
+      <div class="dishes-grid" data-category="drink"></div>
+    </section>
+
+    <section class="menu-section" data-active-filter="">
+      <h2>Выберите десерт</h2>
+      <div class="filters">
+        <button class="filter-btn" data-kind="small">маленькая порция</button>
+        <button class="filter-btn" data-kind="medium">средняя порция</button>
+        <button class="filter-btn" data-kind="large">большая порция</button>
+      </div>
+      <div class="dishes-grid" data-category="dessert"></div>
+    </section>
+  </main>
+
+  <div class="sticky-panel" id="sticky-panel">
+    <div class="sticky-panel-content">
+      <span class="sticky-total" id="sticky-total">Итого: 0₽</span>
+      <a href="checkout.html" class="sticky-link" id="sticky-link">Перейти к оформлению</a>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+      <p class="modal-text" id="modal-text"></p>
+      <button class="modal-ok" id="modal-ok">Окей 👌</button>
+    </div>
+  </div>
+
+  <footer id="contacts">
+    <p>Позвонить нам <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+    <p>Написать нам <a href="mailto:zakaz@sytiyboss.ru">zakaz@sytiyboss.ru</a></p>
+    <p>Мы находимся по адресу: г. Москва, ул. Ленина, д. 15</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

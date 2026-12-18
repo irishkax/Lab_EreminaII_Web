@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сытый босс - Доставка бизнес-ланчей</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Кастомные стили -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- НАВИГАЦИЯ -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-egg-fried text-warning"></i> Сытый босс
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Преимущества</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cta">Заказать</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Контакты</a></li>
+          <li class="nav-item"><a class="nav-link" href="lunch-menu.html">Собрать ланч</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h1 class="display-4 fw-bold mb-3">Сытый босс</h1>
+          <p class="lead mb-4">Доставка домашних бизнес-ланчей в офисы Москвы. Готовим из свежих продуктов каждое утро и привозим обед точно к назначенному времени.</p>
+          <a href="lunch-menu.html" class="btn btn-primary btn-lg me-3">
+            <i class="bi bi-basket"></i> Собрать ланч
+          </a>
+          <a href="#features" class="btn btn-outline-secondary btn-lg">
+            Узнать больше
+          </a>
+        </div>
+        <div class="col-lg-6">
+          <img src="images/lunch.jpg" alt="Бизнес-ланчи от Сытый босс" class="img-fluid rounded-4 shadow-lg">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРЕИМУЩЕСТВА -->
+  <section id="features" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Почему выбирают нас</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm feature-card">
+            <div class="card-body text-center p-4">
+              <div class="feature-icon mb-3">
+                <i class="bi bi-clock-history"></i>
+              </div>
+              <h5 class="card-title fw-bold">Быстрая доставка</h5>
+              <p class="card-text">Доставляем за 30 минут или обед бесплатно. Точно к назначенному времени.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm feature-card">
+            <div class="card-body text-center p-4">
+              <div class="feature-icon mb-3">
+                <i class="bi bi-egg-fried"></i>
+              </div>
+              <h5 class="card-title fw-bold">Свежие продукты</h5>
+              <p class="card-text">Готовим из свежих продуктов каждое утро. Никаких заморозок и полуфабрикатов.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm feature-card">
+            <div class="card-body text-center p-4">
+              <div class="feature-icon mb-3">
+                <i class="bi bi-cup-hot"></i>
+              </div>
+              <h5 class="card-title fw-bold">Бесплатный компот</h5>
+              <p class="card-text">К каждому заказу — компот в подарок. Приятный бонус к вашему обеду.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm feature-card">
+            <div class="card-body text-center p-4">
+              <div class="feature-icon mb-3">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <h5 class="card-title fw-bold">Доставка по Москве</h5>
+              <p class="card-text">Работаем по всей Москве. Доставим обед в любой офис столицы.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm feature-card">
+            <div class="card-body text-center p-4">
+              <div class="feature-icon mb-3">
+                <i class="bi bi-star"></i>
+              </div>
+              <h5 class="card-title fw-bold">Разнообразное меню</h5>
+              <p class="card-text">Более 30 блюд на выбор: супы, горячее, салаты, напитки и десерты.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm feature-card">
+            <div class="card-body text-center p-4">
+              <div class="feature-icon mb-3">
+                <i class="bi bi-wallet2"></i>
+              </div>
+              <h5 class="card-title fw-bold">Доступные цены</h5>
+              <p class="card-text">Полноценный обед от 195₽. Выгодные комбо-наборы для вашего офиса.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section id="cta" class="cta-section py-5 text-white">
+    <div class="container text-center">
+      <h2 class="display-5 fw-bold mb-4">Голодны? Закажите ланч прямо сейчас!</h2>
+      <p class="lead mb-4">Соберите свой идеальный обед из свежих блюд и получите его с доставкой в офис</p>
+      <a href="lunch-menu.html" class="btn btn-light btn-lg px-5 py-3">
+        <i class="bi bi-basket-fill"></i> Собрать ланч
+      </a>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ И ФОРМА -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Свяжитесь с нами</h2>
+      <div class="row g-5">
+        <!-- Контактная информация -->
+        <div class="col-lg-6">
+          <h4 class="mb-4">Контактная информация</h4>
+          <div class="contact-item mb-3">
+            <i class="bi bi-telephone-fill text-primary me-3"></i>
+            <div>
+              <strong>Телефон</strong>
+              <p class="mb-0"><a href="tel:+79991234567" class="text-decoration-none">+7 (999) 123-45-67</a></p>
+            </div>
+          </div>
+          <div class="contact-item mb-3">
+            <i class="bi bi-envelope-fill text-primary me-3"></i>
+            <div>
+              <strong>Email</strong>
+              <p class="mb-0"><a href="mailto:zakaz@sytiyboss.ru" class="text-decoration-none">zakaz@sytiyboss.ru</a></p>
+            </div>
+          </div>
+          <div class="contact-item mb-3">
+            <i class="bi bi-geo-alt-fill text-primary me-3"></i>
+            <div>
+              <strong>Адрес</strong>
+              <p class="mb-0">г. Москва, ул. Ленина, д. 15</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="bi bi-clock-fill text-primary me-3"></i>
+            <div>
+              <strong>Время работы</strong>
+              <p class="mb-0">Пн-Пт: 7:00 - 23:00</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Форма обратной связи -->
+        <div class="col-lg-6">
+          <h4 class="mb-4">Напишите нам</h4>
+          <form id="contact-form">
+            <div class="mb-3">
+              <label for="name" class="form-label">Ваше имя</label>
+              <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="phone" class="form-label">Телефон</label>
+              <input type="tel" class="form-control" id="phone">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Сообщение</label>
+              <textarea class="form-control" id="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">
+              <i class="bi bi-send"></i> Отправить
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="fw-bold"><i class="bi bi-egg-fried text-warning"></i> Сытый босс</h5>
+          <p class="mb-0">Доставка бизнес-ланчей в офисы Москвы</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="mb-1">
+            <i class="bi bi-telephone"></i> <a href="tel:+79991234567" class="text-white text-decoration-none">+7 (999) 123-45-67</a>
+          </p>
+          <p class="mb-0">
+            <i class="bi bi-envelope"></i> <a href="mailto:zakaz@sytiyboss.ru" class="text-white text-decoration-none">zakaz@sytiyboss.ru</a>
+          </p>
+        </div>
+      </div>
+      <hr class="my-3 border-secondary">
+      <div class="text-center">
+        <p class="mb-0">&copy; 2024 Сытый босс. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Скрипт для формы -->
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Спасибо за сообщение! Мы свяжемся с вами в ближайшее время.');
+      this.reset();
+    });
+
+    // Плавная прокрутка для якорных ссылок
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
